@@ -1,0 +1,13 @@
+# Project place file
+/roblox.rbxlx
+/*.rbxl
+/*.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+# Temporary scratch scripts
+scratch/
+
+sourcemap.json
